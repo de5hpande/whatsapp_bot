@@ -1,0 +1,6 @@
+llm:
+  google:
+    provider: "vertex"
+    model_name: "gemini-2.5-flash"
+    temperature: 0
+    max_output_tokens: 2048

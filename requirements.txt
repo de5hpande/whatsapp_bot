@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-community
+langchain-core
+langchain-openai
+langchain-google-genai
+langchain-google-vertexai
+python-dotenv
+boto3
+fastapi
+uvicorn
